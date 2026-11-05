@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Erick Rodriguez — desarrollo web full stack</title>
+  <desc id="desc">Encabezado azul oscuro con detalles en azul y verde, y las tecnologías Angular, Spring Boot, PostgreSQL y MongoDB.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1729" />
+      <stop offset="100%" stop-color="#142d42" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#background)" />
+  <rect width="1200" height="280" rx="24" fill="url(#grid)" />
+  <rect x="64" y="42" width="78" height="5" rx="2.5" fill="url(#accent)" />
+  <text x="64" y="87" fill="#7dd3fc" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="4">PORTAFOLIO DE DESARROLLO</text>
+  <text x="64" y="159" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700">Erick Rodriguez</text>
+  <text x="66" y="204" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="23">Desarrollo web full stack</text>
+  <text x="66" y="242" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="16">Angular  ·  Spring Boot  ·  PostgreSQL  ·  MongoDB</text>
+  <circle cx="1050" cy="140" r="81" fill="none" stroke="url(#accent)" stroke-width="3" />
+  <circle cx="1050" cy="140" r="68" fill="#102436" />
+  <text x="1050" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700">ER</text>
+</svg>
