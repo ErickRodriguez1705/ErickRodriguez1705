@@ -12,17 +12,30 @@
 
 Soy **Erick Rodriguez**, desarrollador web en formación. Me interesa construir aplicaciones completas: interfaces claras, APIs seguras y modelos de datos adecuados para cada necesidad. Actualmente busco una oportunidad de prácticas en desarrollo de software.
 
-En mi proyecto más reciente desarrollé un portal de siniestros vehiculares con Angular y Spring Boot, integrando PostgreSQL y MongoDB.
+En mi proyecto más reciente desarrollé un portal de siniestros vehiculares con Angular y Spring Boot, integrando PostgreSQL y MongoDB. Ahora estoy desarrollando Olin, una app de inventario y Kardex con Angular, NestJS y PostgreSQL.
 
 ## Tecnologías con las que trabajo
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,java,spring,postgres,mongodb,git,github&perline=8" alt="Angular, TypeScript, Java, Spring Boot, PostgreSQL, MongoDB, Git y GitHub" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,nestjs,java,spring,postgres,mongodb,docker,git,github&perline=10" alt="Angular, TypeScript, NestJS, Java, Spring Boot, PostgreSQL, MongoDB, Git y GitHub" />
 </p>
 
-<p align="center"><strong>Frontend:</strong> Angular y TypeScript &nbsp;|&nbsp; <strong>Backend:</strong> Java y Spring Boot &nbsp;|&nbsp; <strong>Datos:</strong> PostgreSQL y MongoDB</p>
+<p align="center"><strong>Frontend:</strong> Angular y TypeScript &nbsp;|&nbsp; <strong>Backend:</strong> Java y Spring Boot &nbsp;|&nbsp; <strong>Datos:</strong> PostgreSQL y MongoDB  &nbsp;|&nbsp; <strong>Despliegue:</strong> Docker</p>
 
-## Proyecto destacado
+## Proyectos destacados
+
+### [Olin: gestión de inventario y Kardex](https://github.com/ErickRodriguez1705/olin)
+
+Aplicación web para controlar el inventario de una empresa. Registra entradas, salidas, mermas y ajustes en un Kardex que no se puede editar: cada corrección queda como un movimiento nuevo enlazado al original. Avisa cuando un producto baja de su stock mínimo, genera reportes en Excel y CSV, y guarda un registro de auditoría con roles de administrador, operador y auditor.
+
+| Capa | Implementación |
+| --- | --- |
+| Interfaz | Angular y TypeScript, con dashboard y avisos en vivo |
+| API | NestJS con sesiones en cookies seguras, protección CSRF y permisos por rol |
+| Datos | PostgreSQL con transacciones que impiden el stock negativo |
+| Despliegue | Docker, Nginx y Caddy con HTTPS |
+
+[Ver código de Olin →](https://github.com/ErickRodriguez1705/olin)
 
 ### [Portal de Siniestros](https://github.com/ErickRodriguez1705/Portal-siniestros)
 
