@@ -20,7 +20,7 @@ En mi proyecto más reciente desarrollé un portal de siniestros vehiculares con
   <img src="https://skillicons.dev/icons?i=angular,ts,nestjs,java,spring,postgres,mongodb,docker,git,github&perline=10" alt="Angular, TypeScript, NestJS, Java, Spring Boot, PostgreSQL, MongoDB, Git y GitHub" />
 </p>
 
-<p align="center"><strong>Frontend:</strong> Angular y TypeScript &nbsp;|&nbsp; <strong>Backend:</strong> Java y Spring Boot &nbsp;|&nbsp; <strong>Datos:</strong> PostgreSQL y MongoDB  &nbsp;|&nbsp; <strong>Despliegue:</strong> Docker</p>
+<p align="center"><strong>Frontend:</strong> Angular y TypeScript &nbsp;|&nbsp; <strong>Backend:</strong> Java, Spring Boot y NestJS &nbsp;|&nbsp; <strong>Datos:</strong> PostgreSQL y MongoDB  &nbsp;|&nbsp; <strong>Despliegue:</strong> Docker</p>
 
 ## Proyectos destacados
 
